@@ -1,0 +1,14 @@
+{
+  "updatedAt": null,
+  "departureCity": "武汉",
+  "preferredPace": "",
+  "budgetLevel": "",
+  "hotelBudgetRmbPerNight": null,
+  "mealBudgetRmbPerPerson": null,
+  "defaultTravelers": 1,
+  "companions": "",
+  "dietaryPreferences": [],
+  "interests": [],
+  "avoidances": [],
+  "notes": []
+}
